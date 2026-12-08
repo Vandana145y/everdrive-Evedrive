@@ -1,0 +1,6 @@
+column,missing,invalid,median_of_valid
+age_years,79,55,7.60
+utilisation_pct,94,50,59.30
+motor_temp_c,82,60,63.70
+vibration_mm_s,106,61,4.09
+error_count,76,52,1.00
